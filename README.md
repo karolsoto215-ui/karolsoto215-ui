@@ -1,4 +1,4 @@
-## Hi there 👋
+hola soy karol y soy portera me gusta cantar , dibujar , toco algo de piano y flauta soy muy alegre y megusta mucho montar caballo y me gustan los animales
 
 <!--
 **karolsoto215-ui/karolsoto215-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
