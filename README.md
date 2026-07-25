@@ -1,7 +1,13 @@
 hola soy karol y soy portera me gusta cantar , dibujar , toco algo de piano y flauta soy muy alegre y megusta mucho montar caballo y me gustan los animales
 
 <!--
-**karolsoto215-ui/karolsoto215-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**karol                                                  
+  <img src="https://media.tenor.com/OFkETBzqZ7IAAAAi/hi.gif" width="300" height="300.8048780487805" alt="a cat is eating french fries in a pixelated image" fetchpriority="high" style="max-width: 280px; background-color: unset;">    <img src="https://media.tenor.com/Vt41WQiX4MwAAAAM/singing-littlebitofab.gif" width="262.5" height="249.375" alt="a cartoon character is standing in front of a microphone ." loading="lazy">
+                                              me gustar cantar y jugar microfutbol
+
+<img src="https://media.tenor.com/6rMPNhvDNr8AAAAm/bubu-singing-bubu-sing.webp" width="262.5" height="304.2613636363636" alt="a cartoon panda bear is holding an acoustic guitar and smiling ." loading="lazy">
+                                     Toco la bateria,la guitarra el xilofono y la flauta  
+                                            soto215-ui/karolsoto215-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
